@@ -273,10 +273,6 @@
 .about-snippet__inner {
   width: var(--container);
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 5rem;
-  align-items: center;
 }
 
 .about-snippet__text h2 {
@@ -298,7 +294,7 @@
 .about-snippet__text p {
   color: var(--color-ink-dim);
   margin-bottom: 1.5rem;
-  max-width: 55ch;
+  max-width: 100%;
 }
 
 .about-snippet__visual {
@@ -702,8 +698,7 @@
 @media (max-width: 992px) {
   .hero__sub-row { grid-template-columns: 1fr; gap: 2rem; }
   .hero__cta { justify-self: start; }
-  .featured__inner { grid-template-columns: 1fr; gap: 3rem; }
-  .about-snippet__inner { grid-template-columns: 1fr; gap: 3rem; }
+  .featured__inner { grid-template-columns: 1fr; gap: 3rem; }  
   .stats__inner { grid-template-columns: 1fr 1fr; }
   .stats__item:nth-child(2n) { border-right: none; }
   .series__head { grid-template-columns: 1fr; gap: 1.5rem; }
